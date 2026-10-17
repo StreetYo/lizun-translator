@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="/__sdk/lizun.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main>
+      <section class="translate" id="translate">
+        <header class="languages">
+          <button class="language" id="source">
+            <span id="source-name"></span>
+            <img src="./icons/chevron.svg" alt="" />
+          </button>
+          <button class="icon-button" id="swap"><img src="./icons/swap.svg" alt="" /></button>
+          <button class="language" id="target">
+            <span id="target-name"></span>
+            <img src="./icons/chevron.svg" alt="" />
+          </button>
+        </header>
+        <div class="panes">
+          <div class="pane lz-card">
+            <textarea id="input" dir="auto" maxlength="5000" spellcheck="false"></textarea>
+            <button class="icon-button corner" id="clear" hidden><img src="./icons/close.svg" alt="" /></button>
+          </div>
+          <div class="pane lz-card">
+            <div class="result" id="result">
+              <p class="translation" id="translation" dir="auto"></p>
+              <div class="dictionary" id="dictionary"></div>
+              <p class="status lz-secondary" id="status" hidden></p>
+              <button class="lz-button" id="retry" hidden></button>
+            </div>
+            <button class="icon-button corner" id="copy" hidden><img id="copy-icon" src="./icons/copy.svg" alt="" /></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="picker" id="picker" hidden>
+        <div class="picker-bar">
+          <span class="picker-title" id="picker-title"></span>
+          <input id="query" type="text" maxlength="40" autocomplete="off" spellcheck="false" />
+          <button class="icon-button" id="cancel"><img src="./icons/close.svg" alt="" /></button>
+        </div>
+        <div class="list" id="list"></div>
+      </section>
+    </main>
+  </body>
+</html>

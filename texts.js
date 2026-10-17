@@ -1,0 +1,68 @@
+/** The widget's own texts by language; the manifest translates its name and settings. */
+export const TEXTS = {
+  en: {
+    auto: 'Detect',
+    autoFound: (name) => `${name} · detected`,
+    swap: 'Swap languages',
+    from: 'Translate from',
+    to: 'Translate into',
+    search: 'Search for a language',
+    recent: 'Recent',
+    all: 'All languages',
+    nothingFound: 'Nothing found',
+    cancel: 'Cancel',
+    placeholder: 'Type or paste text',
+    placeholderEnter: 'Type or paste text, then press Enter',
+    clear: 'Clear',
+    copy: 'Copy the translation',
+    copied: 'Copied',
+    copyFailed: 'Could not copy',
+    translating: 'Translating…',
+    flipped: (name) => `Already in this language, so into ${name}`,
+    retry: 'Try again',
+    errors: {
+      offline: 'No connection',
+      limited: 'The service asks to wait a little. Try again later or pick another service in the settings.',
+      noKey: 'DeepL needs a key: add it in Settings > Widgets > Translator.',
+      badKey: 'DeepL does not accept the key. Check it in Settings > Widgets > Translator.',
+      quota: 'The free amount of this service is used up. Pick another service in the settings.',
+      unsupported: 'This service cannot translate between these languages.',
+      failed: 'Could not translate',
+    },
+  },
+  ru: {
+    auto: 'Определить',
+    autoFound: (name) => `${name} · определён`,
+    swap: 'Поменять языки местами',
+    from: 'Перевести с',
+    to: 'Перевести на',
+    search: 'Найти язык',
+    recent: 'Недавние',
+    all: 'Все языки',
+    nothingFound: 'Ничего не найдено',
+    cancel: 'Отмена',
+    placeholder: 'Введите или вставьте текст',
+    placeholderEnter: 'Введите или вставьте текст и нажмите Enter',
+    clear: 'Очистить',
+    copy: 'Скопировать перевод',
+    copied: 'Скопировано',
+    copyFailed: 'Не удалось скопировать',
+    translating: 'Переводим…',
+    flipped: (name) => `Текст уже на этом языке, поэтому на ${name.toLocaleLowerCase('ru')}`,
+    retry: 'Повторить',
+    errors: {
+      offline: 'Нет связи',
+      limited: 'Сервис просит подождать. Повторите позже или выберите другой сервис в настройках.',
+      noKey: 'Для DeepL нужен ключ: добавьте его в Настройки > Виджеты > Переводчик.',
+      badKey: 'DeepL не принимает ключ. Проверьте его в Настройки > Виджеты > Переводчик.',
+      quota: 'Бесплатный объём этого сервиса исчерпан. Выберите другой сервис в настройках.',
+      unsupported: 'Этот сервис не переводит между этими языками.',
+      failed: 'Не удалось перевести',
+    },
+  },
+};
+
+/** `ru` for Russian, `en` for everything else: the languages the widget has texts in. */
+export function pickLanguage(code) {
+  return code?.toLowerCase().startsWith('ru') ? 'ru' : 'en';
+}
