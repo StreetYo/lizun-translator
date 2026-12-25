@@ -153,6 +153,10 @@ button {
 
 .result.stale .translation,
 .result.stale .dictionary {
+  opacity: 0.5;
+}
+
+.dictionary {
   display: flex;
   flex-direction: column;
   gap: 2px;

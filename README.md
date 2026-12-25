@@ -6,14 +6,12 @@ your own key, or MyMemory.
 
 ## Install
 
-In Lizun, open Settings > Widgets > Add a widget, paste this link and press Install:
+In Lizun, open Settings > Library and press Install on Translator. Or paste this link under Other
+sources on the same page:
 
 ```
 https://github.com/StreetYo/lizun-translator
 ```
-
-To install a fixed version, use the link of a release instead, for example
-`https://github.com/StreetYo/lizun-translator/releases/tag/v1.0.0`.
 
 The widget needs a Lizun build with `network.request` and `clipboard.writeText`.
 
@@ -71,9 +69,10 @@ The widget is plain HTML, CSS and JavaScript with no build step:
 | `texts.js` | The widget's texts in English and Russian |
 | `icons/` | Icons |
 
-To try changes, choose this folder in Settings > Widgets > Add a widget, or copy it to
+To try changes, choose this folder in Settings > Library > Other sources, or copy it to
 `%APPDATA%\app.lizun.desktop\widgets\lizun.translator\` and press Reload. How widgets work:
 [Writing a Lizun widget](https://github.com/StreetYo/Lizun/blob/master/docs/widgets.md).
 
-To release a version, raise `version` in `manifest.json`, then tag and publish a GitHub release
-(`v1.0.1`).
+To release a version, raise `version` in `manifest.json` and push, then
+[update Lizun's catalog](https://github.com/StreetYo/Lizun/blob/master/docs/widget-catalog.md#adding-your-widget),
+which pins every widget to a commit.
