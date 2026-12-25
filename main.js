@@ -156,7 +156,8 @@ function swap() {
   if (choice.source !== 'auto') choice.source = to;
   choice.alternate = to;
   choice.target = from;
-  if (result && !status) input.value = result.text;
+  // Text typed since the last translation stays; only a translation of the text shown replaces it.
+  if (result && !status && result.input === input.value) input.value = result.text;
   remember(from);
   run({ force: true });
 }
